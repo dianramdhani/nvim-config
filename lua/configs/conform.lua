@@ -3,6 +3,8 @@ local options = {
     lua = { "stylua" },
     c = { "clang-format" },
     cpp = { "clang-format" },
+    -- goimports merapikan import, lalu gofumpt memformat kode (lebih ketat dari gofmt).
+    go = { "goimports", "gofumpt" },
     javascript = { "biome" },
     typescript = { "biome" },
     javascriptreact = { "biome" },

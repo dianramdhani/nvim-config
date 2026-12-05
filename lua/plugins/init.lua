@@ -152,6 +152,9 @@ return {
       ensure_installed = {
         "tree-sitter-cli",
         "css-lsp",
+        "gofumpt",
+        "goimports",
+        "gopls",
         "html-lsp",
         "json-lsp",
         "prettier",
@@ -171,6 +174,10 @@ return {
       opts.ensure_installed = vim.list_extend(opts.ensure_installed or {}, {
         "bash",
         "css",
+        "go",
+        "gomod",
+        "gosum",
+        "gowork",
         "html",
         "javascript",
         "jsdoc",

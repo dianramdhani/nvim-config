@@ -21,8 +21,8 @@ Konfigurasi ini memakai **NvChad v2.5** sebagai dasar, lalu menambahkan pengatur
 | `lua/mappings/workflow.lua` | Shortcut Storybook, path, diagnostic, Markdown, dan browser. |
 | `lua/plugins/init.lua` | Daftar plugin tambahan dan kapan plugin dimuat. |
 | `lua/configs/lazy.lua` | Pengaturan lazy.nvim, termasuk plugin bawaan yang dinonaktifkan. |
-| `lua/configs/conform.lua` | Formatter untuk tiap jenis file dan format otomatis saat menyimpan. |
-| `lua/configs/lspconfig.lua` | Language server yang aktif dan shortcut LSP. |
+| `lua/configs/conform.lua` | Formatter untuk tiap jenis file (Go: `goimports` + `gofumpt`) dan format otomatis saat menyimpan. |
+| `lua/configs/lspconfig.lua` | Language server yang aktif (termasuk `gopls` untuk Go) dan shortcut LSP. |
 | `lua/configs/markdown_preview.lua` | Pengaturan pratinjau Markdown di browser. |
 | `AGENTS.md` | Aturan untuk agen AI yang mengubah config ini, termasuk alur auto commit dan push. `CLAUDE.md` hanya merujuk ke file ini. |
 | `lazy-lock.json` | Versi plugin yang dikunci oleh lazy.nvim; biasanya dikelola otomatis. |
