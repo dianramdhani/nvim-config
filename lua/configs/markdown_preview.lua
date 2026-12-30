@@ -108,7 +108,7 @@ function M.setup()
   else
     vim.g.mkdp_open_to_the_world = 0
     vim.g.mkdp_open_ip = ""
-    vim.g.mkdp_browser = "google-chrome"
+    vim.g.mkdp_browser = "" -- Kosong = pakai browser bawaan sistem.
     vim.g.mkdp_browserfunc = ""
   end
 end
